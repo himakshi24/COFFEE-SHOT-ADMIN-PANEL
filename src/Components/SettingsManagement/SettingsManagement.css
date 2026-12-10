@@ -1,0 +1,160 @@
+.settings-management {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.settings-heading {
+  margin-bottom: 20px;
+}
+
+.settings-eyebrow {
+  margin: 0 0 9px;
+  color: #9b7962;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.settings-heading h1 {
+  margin: 0;
+  color: #33231a;
+  font-size: clamp(26px, 3vw, 33px);
+  letter-spacing: -.8px;
+}
+
+.settings-heading > div > p:last-child {
+  margin: 8px 0 0;
+  color: #897a70;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.settings-message {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.settings-message.is-error {
+  color: #9b4f3f;
+  background: #fff1ed;
+}
+
+.settings-message.is-success {
+  color: #426d51;
+  background: #eef7f0;
+}
+
+.settings-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.settings-card {
+  padding: 21px;
+  display: grid;
+  gap: 15px;
+  background: #fff;
+  border: 1px solid #efe8e2;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(48, 32, 24, .025);
+}
+
+.settings-card-heading {
+  margin-bottom: 2px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.settings-card-heading > svg {
+  flex: 0 0 auto;
+  color: #9b7962;
+}
+
+.settings-card-heading h2 {
+  margin: 0;
+  color: #49382d;
+  font-size: 15px;
+}
+
+.settings-card-heading p {
+  margin: 5px 0 0;
+  color: #9a8b81;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.settings-card > label {
+  display: grid;
+  gap: 7px;
+  color: #5c4a3e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.settings-card input {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 11px;
+  box-sizing: border-box;
+  color: #49382d;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.settings-card input:focus {
+  border-color: #b38e76;
+  outline: 3px solid rgba(179, 142, 118, .14);
+}
+
+.settings-submit {
+  min-height: 40px;
+  justify-self: start;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #fff;
+  background: #70452f;
+  border: 1px solid #70452f;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.settings-submit:hover:not(:disabled) {
+  background: #5c3928;
+}
+
+.settings-submit:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+.settings-management button:focus-visible {
+  outline: 3px solid #d5ab8e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .settings-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .settings-card {
+    padding: 17px 13px;
+  }
+}

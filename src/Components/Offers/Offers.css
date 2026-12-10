@@ -1,0 +1,479 @@
+.offers-page {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.offers-heading {
+  margin-bottom: 22px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.offers-eyebrow {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9b7962;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.offers-heading h1 {
+  margin: 0;
+  color: #33231a;
+  font-size: clamp(26px, 3vw, 33px);
+  letter-spacing: -0.8px;
+}
+
+.offers-heading p {
+  margin: 8px 0 0;
+  color: #897a70;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.offers-primary-button,
+.offers-secondary-button {
+  min-height: 40px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.offers-primary-button {
+  color: #fff;
+  background: #70452f;
+  border: 1px solid #70452f;
+}
+
+.offers-primary-button:hover:not(:disabled) {
+  background: #5c3928;
+}
+
+.offers-secondary-button {
+  color: #6b5b51;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+}
+
+.offers-primary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.offers-tabs {
+  min-height: 46px;
+  padding: 4px;
+  display: flex;
+  gap: 4px;
+  background: #eee8e2;
+  border-radius: 11px 11px 0 0;
+}
+
+.offers-tab {
+  min-width: 120px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #786b61;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.offers-tab.is-active {
+  color: #70452f;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(48, 32, 24, 0.08);
+}
+
+.offers-tab > span {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  display: inline-grid;
+  place-items: center;
+  color: #80634f;
+  background: #f5eee8;
+  border-radius: 999px;
+  font-size: 10px;
+}
+
+.offers-panel {
+  min-height: 400px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #efe8e2;
+  border-top: 0;
+  border-radius: 0 0 13px 13px;
+  box-shadow: 0 3px 12px rgba(48, 32, 24, 0.025);
+}
+
+.offers-message {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.offers-message.is-error {
+  color: #9b4f3f;
+  background: #fff1ed;
+}
+
+.offers-message.is-success {
+  color: #426d51;
+  background: #eef7f0;
+}
+
+.offers-list-heading,
+.offers-form-heading {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.offers-list-heading h2,
+.offers-form-heading h2 {
+  margin: 0;
+  color: #49382d;
+  font-size: 16px;
+}
+
+.offers-list-heading p,
+.offers-form-heading p {
+  margin: 5px 0 0;
+  color: #a09187;
+  font-size: 11px;
+}
+
+.offers-form-heading > span {
+  color: #a09187;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.offers-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.offers-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.offers-table th {
+  padding: 11px 12px;
+  color: #9a8b81;
+  background: #faf8f6;
+  border-bottom: 1px solid #eee8e2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.45px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.offers-table th:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.offers-table th:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.offers-table td {
+  padding: 13px 12px;
+  color: #76675d;
+  border-bottom: 1px solid #f3eeea;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.offers-item-cell {
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.offers-item-cell > img,
+.offers-image-placeholder {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  color: #875b41;
+  background: #f7f0eb;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.offers-item-cell > span:last-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.offers-item-cell strong {
+  overflow: hidden;
+  max-width: 250px;
+  color: #49382d;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.offers-item-cell small {
+  overflow: hidden;
+  max-width: 280px;
+  color: #988980;
+  font-size: 10px;
+  text-overflow: ellipsis;
+}
+
+.offers-discount {
+  color: #70452f;
+}
+
+.offers-status {
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.offers-status.is-active {
+  color: #527563;
+  background: #edf5ef;
+}
+
+.offers-status.is-inactive {
+  color: #a15b46;
+  background: #fff0e9;
+}
+
+.offers-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.offers-row-actions button {
+  min-height: 30px;
+  padding: 0 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #70452f;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.offers-row-actions button:hover:not(:disabled) {
+  background: #faf6f2;
+}
+
+.offers-row-actions button.is-delete {
+  color: #9b4f3f;
+}
+
+.offers-row-actions button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.offers-empty-state {
+  min-height: 220px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #988980;
+  text-align: center;
+  font-size: 12px;
+}
+
+.offers-empty-state > svg {
+  margin-bottom: 8px;
+  color: #9b7962;
+}
+
+.offers-empty-state h3 {
+  margin: 0;
+  color: #49382d;
+  font-size: 14px;
+}
+
+.offers-empty-state p {
+  margin: 6px 0 14px;
+}
+
+.offers-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.offers-form-grid label {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #5c4a3e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.offers-form-grid label b {
+  color: #b25d43;
+}
+
+.offers-form-grid input,
+.offers-form-grid select,
+.offers-form-grid textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 11px;
+  color: #49382d;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.offers-form-grid textarea {
+  resize: vertical;
+}
+
+.offers-form-grid input:focus,
+.offers-form-grid select:focus,
+.offers-form-grid textarea:focus {
+  border-color: #b38e76;
+  outline: 3px solid rgba(179, 142, 118, 0.14);
+}
+
+.offers-field-hint {
+  color: #9a8b81;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.offers-description-field {
+  grid-column: 1 / -1;
+}
+
+.offers-active-toggle {
+  margin-top: 17px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+}
+
+.offers-active-toggle input {
+  width: 16px;
+  height: 16px;
+  accent-color: #70452f;
+}
+
+.offers-active-toggle > span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.offers-active-toggle strong {
+  color: #5c4a3e;
+  font-size: 11px;
+}
+
+.offers-active-toggle small {
+  color: #9a8b81;
+  font-size: 10px;
+}
+
+.offers-form-footer {
+  margin-top: 24px;
+  padding-top: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid #f0e9e3;
+}
+
+.offers-form-footer p {
+  margin: 0;
+  color: #9a8b81;
+  font-size: 10px;
+}
+
+.offers-form-footer > div {
+  display: flex;
+  gap: 9px;
+}
+
+.offers-page button:focus-visible {
+  outline: 3px solid #d5ab8e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .offers-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .offers-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offers-description-field {
+    grid-column: auto;
+  }
+
+  .offers-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .offers-form-footer > div {
+    justify-content: flex-end;
+  }
+
+  .offers-panel {
+    padding: 17px 13px;
+  }
+}

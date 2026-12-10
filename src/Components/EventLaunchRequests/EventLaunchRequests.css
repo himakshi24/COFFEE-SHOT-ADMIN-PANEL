@@ -1,0 +1,365 @@
+.launch-requests-admin {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.launch-requests-admin-heading {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.launch-requests-admin-eyebrow {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9b7962;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.launch-requests-admin-heading h1 {
+  margin: 0;
+  color: #33231a;
+  font-size: clamp(26px, 3vw, 33px);
+  letter-spacing: -0.8px;
+}
+
+.launch-requests-admin-heading p {
+  margin: 8px 0 0;
+  color: #897a70;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.launch-requests-refresh,
+.launch-request-actions button {
+  min-height: 38px;
+  padding: 0 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.launch-requests-refresh {
+  color: #6b5b51;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+}
+
+.launch-requests-refresh:disabled,
+.launch-request-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.launch-requests-refresh .is-spinning {
+  animation: launch-requests-spin 1s linear infinite;
+}
+
+@keyframes launch-requests-spin {
+  to { transform: rotate(360deg); }
+}
+
+.launch-requests-summary {
+  margin-bottom: 17px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.launch-requests-summary > div {
+  min-width: 0;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #efe8e2;
+  border-radius: 11px;
+}
+
+.launch-requests-summary span {
+  color: #82736a;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.launch-requests-summary strong {
+  color: #33231a;
+  font-size: 18px;
+}
+
+.launch-requests-message {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.launch-requests-message.is-error {
+  color: #9b4f3f;
+  background: #fff1ed;
+}
+
+.launch-requests-message.is-success {
+  color: #426d51;
+  background: #eef7f0;
+}
+
+.launch-requests-panel {
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #efe8e2;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(48, 32, 24, 0.025);
+}
+
+.launch-requests-filters {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.launch-requests-filters button {
+  min-height: 34px;
+  padding: 0 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #786b61;
+  background: #fff;
+  border: 1px solid #e8dfd8;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.launch-requests-filters button.is-active {
+  color: #fff;
+  background: #70452f;
+  border-color: #70452f;
+}
+
+.launch-requests-filters button span {
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  background: rgba(112, 69, 47, 0.09);
+  border-radius: 999px;
+  font-size: 9px;
+}
+
+.launch-requests-filters button.is-active span {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.launch-requests-list {
+  display: grid;
+  gap: 12px;
+}
+
+.launch-request-card {
+  padding: 17px;
+  background: #fff;
+  border: 1px solid #f0e9e3;
+  border-radius: 11px;
+}
+
+.launch-request-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.launch-request-card-eyebrow {
+  margin: 0 0 5px;
+  color: #9b7962;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.launch-request-card-heading h2 {
+  margin: 0;
+  color: #49382d;
+  font-size: 16px;
+}
+
+.launch-request-status {
+  padding: 6px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.launch-request-status.is-pending {
+  color: #8a641c;
+  background: #fff5dc;
+}
+
+.launch-request-status.is-approved {
+  color: #527563;
+  background: #edf5ef;
+}
+
+.launch-request-status.is-rejected {
+  color: #9b4f3f;
+  background: #fff1ed;
+}
+
+.launch-request-meta,
+.launch-request-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 17px;
+  color: #786b61;
+  font-size: 10px;
+  margin-top: 12px;
+}
+
+.launch-request-meta > span,
+.launch-request-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.launch-request-meta svg,
+.launch-request-contact svg {
+  flex: 0 0 auto;
+  color: #9b7962;
+}
+
+.launch-request-contact a:hover {
+  color: #70452f;
+}
+
+.launch-request-contact strong {
+  color: #49382d;
+  font-size: 11px;
+}
+
+.launch-request-description {
+  margin: 12px 0 0;
+  color: #786b61;
+  font-size: 11px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.launch-request-admin-note {
+  margin: 12px 0 0;
+  padding: 9px 11px;
+  color: #5c4a3e;
+  background: #f8f3ef;
+  border-left: 2px solid #9b7962;
+  font-size: 11px;
+}
+
+.launch-request-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.launch-request-approve {
+  color: #fff;
+  background: #527563;
+  border: 1px solid #527563;
+}
+
+.launch-request-approve:hover:not(:disabled) {
+  background: #426453;
+}
+
+.launch-request-reject {
+  color: #9b4f3f;
+  background: #fff;
+  border: 1px solid #ead3cc;
+}
+
+.launch-request-reject:hover:not(:disabled) {
+  background: #fff1ed;
+}
+
+.launch-requests-empty {
+  min-height: 200px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #988980;
+  text-align: center;
+}
+
+.launch-requests-empty > svg {
+  margin-bottom: 8px;
+  color: #9b7962;
+}
+
+.launch-requests-empty h2 {
+  margin: 0;
+  color: #49382d;
+  font-size: 14px;
+}
+
+.launch-requests-empty p {
+  margin: 7px 0 0;
+  font-size: 11px;
+}
+
+.launch-requests-admin button:focus-visible {
+  outline: 3px solid #d5ab8e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .launch-requests-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .launch-requests-admin-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .launch-requests-panel {
+    padding: 14px 12px;
+  }
+
+  .launch-request-card {
+    padding: 14px 11px;
+  }
+
+  .launch-request-card-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,47 @@
+.admin-app {
+  min-height: 100vh;
+}
+
+.admin-body {
+  min-height: calc(100vh - 76px);
+  display: flex;
+}
+
+.admin-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px 34px;
+}
+
+.admin-content-eyebrow {
+  margin: 0 0 8px;
+  color: #9b7962;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.admin-content h1 {
+  margin: 0;
+  color: #2f2018;
+  font-size: clamp(26px, 3vw, 34px);
+  letter-spacing: -0.8px;
+}
+
+.admin-content-description {
+  margin: 10px 0 0;
+  color: #85766d;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .admin-body {
+    flex-direction: column;
+  }
+
+  .admin-content {
+    padding: 24px 20px;
+  }
+}
