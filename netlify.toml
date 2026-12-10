@@ -1,0 +1,4 @@
+[build]
+  # Install dependencies before building, since node_modules is no longer committed.
+  command = "npm install --no-audit --no-fund && npm run build"
+  publish = "build"
