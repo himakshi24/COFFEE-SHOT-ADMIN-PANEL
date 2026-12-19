@@ -1,10 +1,10 @@
 import React, { useCallback, useEffect, useState } from 'react'
-import { Bell, ChevronRight, LogOut, RefreshCw } from 'lucide-react'
+import { Bell, ChevronRight, LogOut, Menu, RefreshCw, X } from 'lucide-react'
 import './Navbar.css'
 
 const API_URL = process.env.REACT_APP_API_URL || 'https://coffee-shot-production.up.railway.app/api'
 
-const Navbar = ({ user, token, onLogout, onNavigate, onSessionExpired }) => {
+const Navbar = ({ user, token, onLogout, onNavigate, onSessionExpired, sidebarOpen, onToggleSidebar }) => {
   const [notificationsOpen, setNotificationsOpen] = useState(false)
   const [pendingBookings, setPendingBookings] = useState(0)
   const [pendingLaunchRequests, setPendingLaunchRequests] = useState(0)
@@ -79,6 +79,16 @@ const Navbar = ({ user, token, onLogout, onNavigate, onSessionExpired }) => {
       </a>
 
       <div className="navbar-actions">
+        <button
+          className="navbar-menu-toggle"
+          type="button"
+          aria-label={sidebarOpen ? 'Close admin navigation' : 'Open admin navigation'}
+          aria-expanded={sidebarOpen}
+          aria-controls="admin-sidebar"
+          onClick={onToggleSidebar}
+        >
+          {sidebarOpen ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
+        </button>
         <div className="navbar-notification-wrap">
           <button
             className="navbar-notification"
@@ -151,7 +161,7 @@ const Navbar = ({ user, token, onLogout, onNavigate, onSessionExpired }) => {
           )}
         </div>
         <span className="navbar-user">{user?.name || user?.email}</span>
-        <button className="navbar-login" type="button" onClick={onLogout}>
+        <button className="navbar-login" type="button" aria-label="Log out" onClick={onLogout}>
           <LogOut size={17} aria-hidden="true" />
           <span>Logout</span>
         </button>

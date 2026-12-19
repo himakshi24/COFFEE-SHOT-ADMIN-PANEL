@@ -10,6 +10,7 @@ import {
   Store,
   Tags,
   UtensilsCrossed,
+  X,
 } from 'lucide-react'
 import './Sidebar.css'
 
@@ -39,7 +40,7 @@ const managementGroups = [
   },
 ]
 
-const Sidebar = ({ activePage, onNavigate, onLogout }) => {
+const Sidebar = ({ activePage, isOpen, onClose, onNavigate, onLogout }) => {
   const [managementOpen, setManagementOpen] = useState(true)
   const [openGroups, setOpenGroups] = useState({
     'Menu Management': true,
@@ -55,7 +56,21 @@ const Sidebar = ({ activePage, onNavigate, onLogout }) => {
   }
 
   return (
-    <aside className="sidebar">
+    <>
+      <button
+        className={`sidebar-backdrop${isOpen ? ' is-open' : ''}`}
+        type="button"
+        aria-label="Close admin navigation"
+        tabIndex={isOpen ? 0 : -1}
+        onClick={onClose}
+      />
+      <aside className={`sidebar${isOpen ? ' is-mobile-open' : ''}`} id="admin-sidebar">
+        <div className="sidebar-mobile-header">
+          <strong>Admin menu</strong>
+          <button type="button" className="sidebar-mobile-close" aria-label="Close admin navigation" onClick={onClose}>
+            <X size={20} aria-hidden="true" />
+          </button>
+        </div>
       <nav className="sidebar-navigation" aria-label="Admin navigation">
         <button
           className={`sidebar-link sidebar-dashboard${activePage === 'Dashboard' ? ' is-active' : ''}`}
@@ -182,7 +197,8 @@ const Sidebar = ({ activePage, onNavigate, onLogout }) => {
           <span>Logout</span>
         </button>
       </div>
-    </aside>
+      </aside>
+    </>
   )
 }
 

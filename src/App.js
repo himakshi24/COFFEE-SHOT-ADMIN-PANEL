@@ -26,7 +26,13 @@ const readAdminSession = () => {
 
 function App() {
   const [activePage, setActivePage] = useState('Dashboard');
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [session, setSession] = useState(readAdminSession);
+
+  const navigateTo = (page) => {
+    setActivePage(page);
+    setSidebarOpen(false);
+  };
 
   const handleLogin = ({ token, user }) => {
     localStorage.setItem('token', token)
@@ -56,15 +62,23 @@ function App() {
         user={session.user}
         token={session.token}
         onLogout={handleLogout}
-        onNavigate={setActivePage}
+        onNavigate={navigateTo}
         onSessionExpired={handleLogout}
+        sidebarOpen={sidebarOpen}
+        onToggleSidebar={() => setSidebarOpen((open) => !open)}
       />
       <div className="admin-body">
-        <Sidebar activePage={activePage} onNavigate={setActivePage} onLogout={handleLogout} />
+        <Sidebar
+          activePage={activePage}
+          isOpen={sidebarOpen}
+          onClose={() => setSidebarOpen(false)}
+          onNavigate={navigateTo}
+          onLogout={handleLogout}
+        />
         {activePage === 'Dashboard' ? (
           <main className="admin-content">
             <Dashboard
-              onNavigate={setActivePage}
+              onNavigate={navigateTo}
               token={session.token}
               onSessionExpired={handleLogout}
             />
@@ -73,7 +87,7 @@ function App() {
           <main className="admin-content">
             <MenuFood
               activePage={activePage}
-              onNavigate={setActivePage}
+              onNavigate={navigateTo}
               token={session.token}
               onSessionExpired={handleLogout}
             />
@@ -82,7 +96,7 @@ function App() {
           <main className="admin-content">
             <Offers
               activePage={activePage}
-              onNavigate={setActivePage}
+              onNavigate={navigateTo}
               token={session.token}
               onSessionExpired={handleLogout}
             />

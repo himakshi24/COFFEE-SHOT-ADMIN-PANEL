@@ -55,6 +55,18 @@
   gap: 14px;
 }
 
+.navbar-menu-toggle {
+  width: 42px;
+  height: 42px;
+  display: none;
+  place-items: center;
+  color: #58483e;
+  background: #faf8f6;
+  border: 1px solid #eee7e1;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
 .navbar-notification-wrap {
   position: relative;
 }
@@ -242,6 +254,7 @@
 }
 
 .navbar-notification:focus-visible,
+.navbar-menu-toggle:focus-visible,
 .navbar-login:focus-visible,
 .navbar-brand:focus-visible {
   outline: 3px solid #d5ab8e;
@@ -279,5 +292,60 @@
 
   .navbar-login {
     padding: 0 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  .navbar-menu-toggle {
+    display: inline-grid;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .navbar-brand {
+    gap: 8px;
+  }
+
+  .navbar-brand-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+
+  .navbar-brand-name {
+    font-size: 14px;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+  .navbar-menu-toggle,
+  .navbar-notification {
+    width: 36px;
+    height: 36px;
+  }
+
+  .navbar-login {
+    width: 36px;
+    min-height: 36px;
+    padding: 0;
+  }
+
+  .navbar-login span {
+    display: none;
   }
 }
